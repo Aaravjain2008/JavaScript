@@ -1,13 +1,13 @@
 import { FloydWarshall } from '../FloydWarshall'
 
 // Preconditions: dist is indexed as an n x n array, with n = dist.length
-// (Graphs/FloydWarshall.js lines 12 and 16). Zero diagonal, Infinity = no edge.
+// (Graphs/FloydWarshall.js lines 14 and 18). Zero diagonal, Infinity = no edge.
 describe('FloydWarshall', () => {
   it('should return [[0]] for a single vertex', () => {
     expect(FloydWarshall([[0]])).toEqual([[0]])
   })
 
-  // No-path case: the comparison on line 16 is false (Infinity > Infinity)
+  // No-path case: the comparison on line 18 is false (Infinity > Infinity)
   it('should keep Infinity when there is no path, then work again', () => {
     const dist = [
       [0, Infinity],
